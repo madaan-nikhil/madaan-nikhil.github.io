@@ -825,6 +825,13 @@ button:focus-visible {
   text-underline-offset: 2px;
 }
 
+.co-first-note {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  font-style: italic;
+  white-space: nowrap;
+}
+
 .pub-tldr {
   font-size: 0.88rem;
   color: var(--ink-muted);
