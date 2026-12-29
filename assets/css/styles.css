@@ -689,6 +689,29 @@ button:focus-visible {
   margin: -4px 0 10px;
 }
 
+.exp-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 12px;
+}
+
+.exp-metric {
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: var(--badge-bg);
+  color: var(--badge-ink);
+  border: 1px solid var(--accent-border);
+}
+
+.exp-bullets strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
 .exp-bullets {
   margin: 0;
   padding-left: 18px;
