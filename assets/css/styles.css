@@ -816,6 +816,12 @@ button:focus-visible {
   font-weight: 500;
 }
 
+.venue-badge--award {
+  background: var(--highlight-bg);
+  color: var(--highlight-ink);
+  font-weight: 600;
+}
+
 .pub-title {
   font-family: var(--font-serif);
   font-size: 1.2rem;
